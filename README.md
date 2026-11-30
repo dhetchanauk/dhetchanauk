@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:090A1A,25:211B45,55:4936A5,80:3987F7,100:20C9C3&amp;height=220&amp;section=header&amp;text=Dhetchana%20Uma%20Gowri%20Krishna&amp;fontSize=36&amp;fontColor=ffffff&amp;fontAlignY=42" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:090A1A,25:211B45,55:4936A5,80:3987F7,100:20C9C3&amp;height=220&amp;section=header&amp;text=Dhetchana%20U%20K%2&amp;fontSize=36&amp;fontColor=ffffff&amp;fontAlignY=42" width="100%"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=600&amp;size=17&amp;duration=4000&amp;pause=1000&amp;color=A78BFA&amp;center=true&amp;vCenter=true&amp;width=1100&amp;lines=Building%2C+experimenting%2C+and+learning+across+AI%2FML%2C+Generative+AI%2C+and+Data+Science"/>
 
